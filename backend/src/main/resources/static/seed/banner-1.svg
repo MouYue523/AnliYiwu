@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="360" viewBox="0 0 1200 360">
+  <defs>
+    <linearGradient id="g" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#2563eb"/>
+      <stop offset="1" stop-color="#14b8a6"/>
+    </linearGradient>
+  </defs>
+  <rect width="1200" height="360" fill="url(#g)"/>
+  <circle cx="1010" cy="70" r="150" fill="#ffffff" opacity="0.10"/>
+  <circle cx="1120" cy="300" r="110" fill="#ffffff" opacity="0.12"/>
+  <circle cx="880" cy="310" r="46" fill="#ffffff" opacity="0.14"/>
+  <text x="80" y="150" font-family="Microsoft YaHei, PingFang SC, sans-serif" font-size="86" font-weight="bold" fill="#ffffff">安理易物</text>
+  <text x="84" y="215" font-family="Microsoft YaHei, PingFang SC, sans-serif" font-size="30" fill="#ffffff" opacity="0.95">安徽理工大学校园二手交易平台</text>
+  <text x="84" y="268" font-family="Microsoft YaHei, PingFang SC, sans-serif" font-size="22" fill="#ffffff" opacity="0.82">让闲置在校园里流动起来 · 山南校区 / 洞山校区</text>
+</svg>

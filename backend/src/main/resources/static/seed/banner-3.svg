@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="360" viewBox="0 0 1200 360">
+  <defs>
+    <linearGradient id="g" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#7c3aed"/>
+      <stop offset="1" stop-color="#2563eb"/>
+    </linearGradient>
+  </defs>
+  <rect width="1200" height="360" fill="url(#g)"/>
+  <circle cx="1000" cy="80" r="140" fill="#ffffff" opacity="0.10"/>
+  <circle cx="1110" cy="290" r="110" fill="#ffffff" opacity="0.12"/>
+  <text x="80" y="150" font-family="Microsoft YaHei, PingFang SC, sans-serif" font-size="80" font-weight="bold" fill="#ffffff">求购墙</text>
+  <text x="84" y="215" font-family="Microsoft YaHei, PingFang SC, sans-serif" font-size="30" fill="#ffffff" opacity="0.95">想收什么，直接发出来</text>
+  <text x="84" y="268" font-family="Microsoft YaHei, PingFang SC, sans-serif" font-size="22" fill="#ffffff" opacity="0.82">让有闲置的同学主动来找你</text>
+</svg>

@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="360" viewBox="0 0 1200 360">
+  <defs>
+    <linearGradient id="g" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#f97316"/>
+      <stop offset="1" stop-color="#e11d48"/>
+    </linearGradient>
+  </defs>
+  <rect width="1200" height="360" fill="url(#g)"/>
+  <circle cx="1020" cy="90" r="140" fill="#ffffff" opacity="0.10"/>
+  <circle cx="1100" cy="300" r="100" fill="#ffffff" opacity="0.12"/>
+  <text x="80" y="145" font-family="Microsoft YaHei, PingFang SC, sans-serif" font-size="70" font-weight="bold" fill="#ffffff">毕业季 · 教材接力</text>
+  <text x="84" y="212" font-family="Microsoft YaHei, PingFang SC, sans-serif" font-size="30" fill="#ffffff" opacity="0.95">学长学姐的书本，下一站交给你</text>
+  <text x="84" y="268" font-family="Microsoft YaHei, PingFang SC, sans-serif" font-size="22" fill="#ffffff" opacity="0.82">教材教辅低至 5 折 · 面对面交易更放心</text>
+</svg>
