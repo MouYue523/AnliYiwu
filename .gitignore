@@ -1,0 +1,16 @@
+node_modules/
+dist/
+target/
+uploads/
+*.log
+.idea/
+.vscode/
+.env
+.env.*
+*.local
+.DS_Store
+Thumbs.db
+*.timestamp-*.mjs
+backend/logs/
+Used-Trading-Platform2-master/
+backend/.mvn/
